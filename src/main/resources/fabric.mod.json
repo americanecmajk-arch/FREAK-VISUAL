@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "nova_visual",
+  "version": "${version}",
+  "name": "FREAK VISUAL",
+  "description": "FREAK VISUAL - a lightweight visual and performance client-side mod.",
+  "authors": ["Nova Visual"],
+  "environment": "client",
+  "entrypoints": { "client": ["dev.nova.visual.NovaVisualClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
